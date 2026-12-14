@@ -9,6 +9,6 @@ jobs:
     steps:
       - name: Hit Supabase endpoint
         run: |
-          curl -fsS -X GET "https://dnaicaukvnxrnbfzexoc.supabase.co/rest/v1/" \
+          curl -fsS -X GET "https://dnaicaukvnxrnbfzexoc.supabase.co/auth/v1/health" \
             -H "apikey: ${{ secrets.SUPABASE_ANON_KEY }}" \
             -H "Authorization: Bearer ${{ secrets.SUPABASE_ANON_KEY }}"
